@@ -44,7 +44,7 @@ Simulador de armas en realidad virtual para Meta Quest 3S. Se juega en el navega
 
 ## Operación de limpieza
 
-Una hoya de 400 m de lado para recorrer a pie: pueblo con azoteas, almacenes, cantera, estación en la meseta, ruinas, poza, campamento, granja y puente. La guarnición (12, 17, 22 o 28 androides, según la dificultad) cambia de sitio en cada partida.
+Una hoya de 400 m de lado para recorrer a pie: pueblo con azoteas, almacenes, cantera, estación en la meseta, ruinas, poza, campamento, granja, puente, un avión estrellado y un control de carretera. En las casas se entra: tienen dos puertas, muebles, escalera y azotea, y los androides también las cruzan. La guarnición (12, 17, 22 o 28 androides, según la dificultad) cambia de sitio en cada partida.
 
 Descansan junto al fuego, charlan, trabajan, vigilan o patrullan hasta que te ven, te oyen o encuentran a un compañero caído. Entonces avisan a los que tienen cerca. Agacharse, el silenciador, el humo y los golpes por la espalda ayudan a pasar desapercibido.
 
@@ -59,7 +59,7 @@ Descansan junto al fuego, charlan, trabajan, vigilan o patrullan hasta que te ve
 | Puños | Aprieta el agarre con la mano vacía y golpea de verdad. Los movimientos lentos o cortos no cuentan |
 | Culatazo | Golpea con cualquier arma que lleves en la mano |
 | «Púa», «Ronzal» y «Badajo» | Cuchillo, hachuela y bastón extensible. Van en la cadera libre. El bastón se abre de un latigazo o con A / X. Los dos primeros se clavan al lanzarlos |
-| «Castaña», «Niebla» y «Relámpago» | Fragmentación, humo y cegadora. Van en el pecho. Quita la anilla con la otra mano, o con A / B, y lánzala: la mecha corre al soltarla |
+| «Castaña», «Niebla» y «Relámpago» | Fragmentación, humo y cegadora. Van en el cinturón. Quita la anilla con la otra mano, o con A / B, y lánzala: la mecha corre al soltarla |
 | Armas de los androides caídos | Recógelas del suelo: conservan las balas que les quedaban. Si la funda está ocupada, al guardarla se cambia por la que tenías |
 
 Se elige en **Arsenal → Equipo**. La fuerza mínima del golpe y los marcadores se ajustan en **Comodidad → Combate**.

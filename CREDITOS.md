@@ -15,6 +15,7 @@ Grabaciones base, recortadas y mezcladas con síntesis propia por `tools/audio-b
 
 - Cielo: [qwantani_late_afternoon_puresky](https://polyhaven.com/a/qwantani_late_afternoon_puresky)
 - Texturas: [concrete_floor_worn_001](https://polyhaven.com/a/concrete_floor_worn_001), [concrete_panels](https://polyhaven.com/a/concrete_panels), [concrete_layers_02](https://polyhaven.com/a/concrete_layers_02), [weathered_planks](https://polyhaven.com/a/weathered_planks), [corrugated_iron_02](https://polyhaven.com/a/corrugated_iron_02), [gravelly_sand](https://polyhaven.com/a/gravelly_sand), [plastered_wall_04](https://polyhaven.com/a/plastered_wall_04), [rocky_gravel](https://polyhaven.com/a/rocky_gravel)
+- Exteriores: [cracked_concrete_wall](https://polyhaven.com/a/cracked_concrete_wall), [medieval_blocks_02](https://polyhaven.com/a/medieval_blocks_02), [old_sandstone_02](https://polyhaven.com/a/old_sandstone_02), [cliff_side](https://polyhaven.com/a/cliff_side), [hessian_230](https://polyhaven.com/a/hessian_230), [mud_cracked_dry_03](https://polyhaven.com/a/mud_cracked_dry_03), [dry_ground_rocks](https://polyhaven.com/a/dry_ground_rocks)
 
 ## Modelos y fuente
 
