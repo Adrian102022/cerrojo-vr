@@ -6,6 +6,10 @@ Simulador de armas en realidad virtual para Meta Quest 3S. Se juega en el navega
 
 ![Cañón del modo Francotirador, visto desde la Atalaya](img/canon-clear.jpg)
 
+## Todo es mecanismo
+
+En casi todos los shooters VR las armas se manejan con las manos y el resto del mundo con botones. Aquí todo se abre, se carga, se da cuerda y se vence con las manos: las cajas fuertes, las persianas, el tiempo y hasta los enemigos, que son androides de cuerda.
+
 ## Cómo entrar
 
 - **En las gafas:** abre el enlace en Meta Quest Browser y pulsa **Entrar en VR**.
@@ -13,15 +17,17 @@ Simulador de armas en realidad virtual para Meta Quest 3S. Se juega en el navega
 
 ## Qué incluye
 
-- **23 armas que se manejan con las manos.** Cada una se carga a su manera: cargadores, peines, tambores, cerrojos, palancas y cartuchos de uno en uno.
+- **24 armas que se manejan con las manos.** Cada una se carga a su manera: cargadores, peines, tambores, cerrojos, palancas y cartuchos de uno en uno.
 - **Visores y accesorios** que se montan en el arma, con miras telescópicas de hasta ×25.
 - **Inventario corporal:** una pistola en el cinturón, un arma larga en la espalda y la munición en el cinturón.
 - **Contador de munición** discreto. Se puede mover, cambiar de tamaño o apagar.
 - **Lecciones de recarga** que salen una vez por arma, solo en el campo de tiro, y se repiten desde el menú.
 - **Cuerpo a cuerpo** con puños, culatazos, cuchillo, hachuela y bastón.
 - **Granadas** de fragmentación, humo y cegadoras, con su anilla y su palanca.
+- **Cajas fuertes** que se abren por tacto y oído, con una mano, mientras disparas con la otra.
+- **Equipo de cuerda:** un reloj que frena el tiempo, un señuelo, un escudo que devuelve balas y cápsulas que cambian el disparo.
 - **Botín:** las armas de los androides caídos se recogen con la munición que les quedaba.
-- **Androides** que se cubren, flanquean y cambian de posición, con cuatro niveles de dificultad.
+- **Androides** que se cubren, flanquean y cambian de posición, con cuatro niveles de dificultad. Todos llevan una llave en la espalda: acertarle los para.
 
 ![Armas del juego](img/armas.jpg)
 
@@ -35,12 +41,31 @@ Simulador de armas en realidad virtual para Meta Quest 3S. Se juega en el navega
 | Armería | Para ver las armas y montar accesorios |
 | Derribo | Noventa segundos: tira las siluetas naranjas y respeta las blancas |
 | Combate | Enfrentamientos contra androides con el equipo que elijas |
+| Recámara | Abre cajas fuertes con las manos, reúne tres cartuchos maestros y dispara la cámara acorazada |
 | Supervivencia | Oleadas crecientes, munición contada y tienda entre rondas |
 | Sandbox | Tu propio escenario: coloca blancos, androides y explosivos |
 
 | Campo de tiro | Armería | Combate |
 | --- | --- | --- |
 | ![Campo de tiro](img/campo-de-tiro.jpg) | ![Armería](img/armeria.jpg) | ![Combate contra androides](img/combate.jpg) |
+
+![Escudero, relojero y fusilero](img/androides.jpg)
+
+## Recámara
+
+![La cámara acorazada](img/recamara.jpg)
+
+Cinco cajas fuertes repartidas por la arena. Tres guardan un **cartucho maestro**. Con los tres se carga la cámara acorazada, que es un cañón de cerrojo gigante y dispara contra su propia puerta. Al abrirla eliges: cobrar o dar otra vuelta, con más puntos y más guardia.
+
+| Cerradura | Cómo se abre |
+| --- | --- |
+| Dial | Agarra la rueda y gira despacio. Cerca del punto cambian el clic y la vibración |
+| Tiradores | Saca cada tirador hasta donde cede y suéltalo ahí |
+| Doble | Mueve las dos palancas a la vez, una con cada mano |
+
+- Puedes trabajar la cerradura con una mano y disparar con la otra.
+- También se pueden reventar las bisagras a tiros o con explosivos: es rápido, pero sube la alarma y estropea parte del contenido.
+- Las **persianas de manivela** cierran las entradas de la arena durante unos segundos.
 
 ## Operación de limpieza
 
@@ -51,6 +76,7 @@ Descansan junto al fuego, charlan, trabajan, vigilan o patrullan hasta que te ve
 - El reloj de la muñeca dice cuántos quedan. Si faltan tres o menos y no aparecen, el juego nombra la zona, nunca el punto exacto.
 - Los marcadores solo salen sobre los que ya has descubierto.
 - Con la palanca a fondo hacia delante, corres.
+- En las casas hay tres cajas fuertes escondidas. Se encuentran por el tictac. Si las abres de oído, ves dónde está la guarnición; si las fuerzas, te oyen.
 
 ## Equipo de mano
 
@@ -62,7 +88,26 @@ Descansan junto al fuego, charlan, trabajan, vigilan o patrullan hasta que te ve
 | «Castaña», «Niebla» y «Relámpago» | Fragmentación, humo y cegadora. Van en el cinturón. Quita la anilla con la otra mano, o con A / B, y lánzala: la mecha corre al soltarla |
 | Armas de los androides caídos | Recógelas del suelo: conservan las balas que les quedaban. Si la funda está ocupada, al guardarla se cambia por la que tenías |
 
+### Equipo de cuerda
+
+| Objeto | Cómo se usa |
+| --- | --- |
+| Volante | Va en la muñeca libre. Gira su corona con la otra mano y pulsa Y (B si eres zurdo) para frenar el tiempo hasta que se acabe la cuerda |
+| «Peonza» | Señuelo: dale cuerda y suéltala. Su zumbido atrae a los androides |
+| «Abanico» | Escudo: se abre con un golpe de muñeca. Si lo abres justo a tiempo, devuelve la bala |
+| Cápsulas de rebote, ancla y trueno | Apóyalas en el arma de la otra mano y gíralas un cuarto de vuelta: cambian los siguientes disparos |
+
+| Organillo, el arma de manivela | Volante de muñeca |
+| --- | --- |
+| ![Organillo](img/organillo.jpg) | ![Volante](img/volante.jpg) |
+
 Se elige en **Arsenal → Equipo**. La fuerza mínima del golpe y los marcadores se ajustan en **Comodidad → Combate**.
+
+## Imprevistos y Oficio
+
+En Combate, Supervivencia y Recámara pueden aparecer tolvaneras, eclipses, un recadero cargado, una caja que cae del cielo o un cortocircuito que para a los androides. Se quitan en **Comodidad → Combate**.
+
+**Oficio** guarda tu progreso en las propias gafas: doce rangos, tres encargos activos y dieciséis medallas. No bloquea nada: subir de rango solo da acabados nuevos para las armas.
 
 ## Francotirador
 
@@ -96,6 +141,8 @@ El clima cambia la visibilidad y el viento:
 
 ## Estado
 
-En desarrollo. Operación de limpieza, el cuerpo a cuerpo, las granadas y los rifles automáticos son recientes y aún no se han probado a fondo en las gafas: puede haber fallos y ajustes de dificultad pendientes.
+En desarrollo. Lo último (Recámara, cajas fuertes, Organillo, equipo de cuerda, imprevistos y Oficio) ha pasado las pruebas automáticas y el emulador WebXR, pero aún no se ha probado con las gafas puestas: puede haber ajustes de tacto y dificultad pendientes.
+
+[Historial de cambios](CHANGELOG.md)
 
 Hecho con Three.js, WebXR y Rapier. Este repositorio contiene la versión compilada, no el código fuente. Las armas son inventadas. [Créditos y licencias](CREDITOS.md).

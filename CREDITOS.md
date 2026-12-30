@@ -2,7 +2,7 @@
 
 ## Sonido (CC0, OpenGameArt)
 
-Grabaciones base, recortadas y mezcladas con síntesis propia por `tools/audio-build.mjs`:
+Grabaciones base, recortadas y mezcladas con síntesis propia por `tools/audio-build.mjs`. La melodía del Organillo, los mecanismos nuevos y el pulso de relojería son síntesis y composición propias:
 
 - [The Free Firearm Sound Library](https://opengameart.org/content/the-free-firearm-sound-library)
 - [Handgun Reload Sound Effect](https://opengameart.org/content/handgun-reload-sound-effect)
